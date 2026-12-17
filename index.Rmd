@@ -1,5 +1,5 @@
 ---
-title: "Ryann Liu"
+title: 'Ryann Liu<br><span style="font-size: 0.40em; font-weight: normal; color: #6c757d;">Data Science Major | University of Texas at Austin</span>'
 image: "ryannpic.jpg"
 links:
   - label: GitHub
@@ -12,19 +12,24 @@ output:
  
 ## About Me
 
-Hello! My name is Ryann, and I am currently a sophomore at the University of Texas at Austin. I am studying Statistics and Data Science and minoring in Art History. My favorite thing about UT so far would probably be the beautiful campus and its architecture. I hope to continue to meet new people, and also learn many new things!
+Hello! My name is Ryann, and I am currently a junior at the University of Texas at Austin. I am majoring in Statistics and Data Science with a minor in Art History. I serve as the Internal Vice President of my sorority Alpha Sigma Rho, as well as the assistant chorus director for the Helping Hornz volunteer organization. I am passionate about helping others, engaging in philanthropy, and applying my skills towards arts and media industries. I am interested in learning about databases as well as machine learning techniques. 
 
-## My Favorite Movies
+## Relevant Projects
 
   <ul>
-      <li>10 Things I Hate About You</li>
-      <li>500 Days of Summer</li>
-      <li>Little Women (1994)</li>
-      <li>Spirited Away</li>
-      <li>Sabrina (1954)</li>
+      <li>Data Analysis of MoMA's Collection Database</li>
+      <li>Stroke Risk Prediction Analysis</li>
+      <li>Austin Water Quality Predictive Modeling</li>
     </ul>
 
-## Time Created
+## Relevant Coursework
 
-**Time:** `r Sys.time()`
+<ul>
+      <li>Elements of Databases</li>
+      <li>Practical Machine Learning</li>
+      <li>Data Visualization</li>
+      <li>Data Product Development</li>
+      <li>Intermediate Statistical Methods</li>
+    </ul>
+
 
